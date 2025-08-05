@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(255, 111, 0);
+}
+
+.box {
+    width: 850px;
+    height: 300px;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 58px;
+    margin: 0 auto;
+    margin-top: 230px;
+}
+
+.card {
+    width: 220px;
+    height: 235px;
+    border-radius: 10px;
+    background-color: #050505E5;
+}
+
+h1 {
+    font-size: 90px;
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+}
+
+p {
+    font-size: 19px;
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+}
